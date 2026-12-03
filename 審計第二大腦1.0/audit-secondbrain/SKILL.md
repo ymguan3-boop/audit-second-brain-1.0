@@ -1,6 +1,6 @@
 ---
 name: audit-secondbrain
-description: 審計第二大腦安裝與知識管理 — Obsidian + OpenCode MCP Vault 設定、批次轉換與分類（/資料處理）、查核意見四層歸檔、每週知識重整。說「第二大腦」「審計第二大腦」「audit-secondbrain」「obsidian 設定」「知識重整」「/資料處理」時載入；生成調查計畫用 audit-investigation-plan，生成工作底稿或查核意見用 audit-working-paper。
+description: 審計第二大腦安裝與知識管理 — Obsidian + OpenCode MCP Vault 設定、批次轉換與分類（/資料處理；掃描件依 [ocr-scanned-files](../ocr-scanned-files/SKILL.md) 自動安裝、分流及驗證）、查核意見四層歸檔、每週知識重整。說「第二大腦」「審計第二大腦」「audit-secondbrain」「obsidian 設定」「知識重整」「/資料處理」時載入；生成調查計畫用 audit-investigation-plan，生成工作底稿或查核意見用 audit-working-paper。
 ---
 
 # 審計第二大腦（安裝與知識管理）
@@ -14,7 +14,7 @@ description: 審計第二大腦安裝與知識管理 — Obsidian + OpenCode MCP
 
 一個基於 Obsidian + OpenCode（MCP Vault）的審計專屬 AI 知識管理系統：
 
-- ✅ 批次轉換 docx/xlsx/pdf/圖片 → markdown
+- ✅ 批次轉換 docx/xlsx/pdf/圖片 → markdown；掃描件 OCR 缺項時按需自動安裝與設定
 - ✅ 自動分類查核報告、法規、查核意見（四層結構）
 - ✅ 查核意見總整理／明細自動維護
 - ✅ 每週自動知識重整
@@ -116,7 +116,7 @@ description: 審計第二大腦安裝與知識管理 — Obsidian + OpenCode MCP
 
 ## 詳細文件
 
-- `references/setup-guide.md`：15 階段完整操作、get_pcode.py 程式碼、批次轉換腳本、清理摘要報告格式、常見問題（v3.2）
+- `references/setup-guide.md`：15 階段完整操作、get_pcode.py 程式碼、批次轉換腳本、清理摘要報告格式、常見問題（v3.3；OCR 依賴按需安裝）
 - `審計第二大腦開工自動同步技能.md`：開工／收工自動同步與 Git 備份
 - `docs/working-paper-principle.md`（repo）：工作底稿生成原則
 
