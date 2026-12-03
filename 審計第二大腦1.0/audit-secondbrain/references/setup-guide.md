@@ -15,7 +15,7 @@ tags:
 
 # 審計第二大腦設定指南（Obsidian 懶人包合併版）
 
-> 版本：v3.3
+> 版本：v3.4
 > 更新日期：2026-12-03
 > 本檔合併自：原 03-建立第二大腦-Obsidian.md + 04-審計第二大腦設定指南.md（審計客製版）
 > v3.3 修正：xlsx 改 pandas/openpyxl、限定掃描 `資料蒐集/`、MD 直接歸檔 `資料處理/`、檔案類型判斷、查核意見章節提取、清理摘要輸出、刪除原始檔前詢問
@@ -92,7 +92,7 @@ tags:
 5. **檢查 Pandoc 是否已安裝**（用於 docx 轉 md，xlsx 改用 pandas/openpyxl）：
    - 先嘗試 `pandoc --version`；若未安裝，依作業系統官方／可信套件來源安裝，Windows 使用 `winget install --id JohnMacFarlane.Pandoc --exact --source winget --accept-source-agreements --accept-package-agreements`。
    - 安裝後記錄 Pandoc 完整路徑；xlsx → md 使用 pandas + openpyxl。
-6. **OCR 引擎按需準備**：Vault 初始安裝不強制預裝 OCR。執行 `/資料處理` 遇到掃描件時，依 `../../ocr-scanned-files/references/ocr-routing.md` 判斷並自動安裝／設定所需引擎、繁中語系及模型，驗證後接續批次；一般文件使用 Tesseract 雙工，複雜版面或表格優先使用本機 MinerU。Tesseract 以 CLI 執行，不把 pytesseract 列為必要套件。需 UAC 時由使用者核准，不繞過權限。
+6. **OCR 引擎按需準備**：Vault 初始安裝不強制預裝 OCR。執行 `/資料處理` 遇到掃描件時，依 `../../ocr-scanned-files/references/ocr-routing.md` 判斷並自動安裝／設定所需引擎、繁中語系及模型，驗證後接續批次；一般掃描文件使用本機 PaddleOCR，複雜版面或表格優先使用本機 MinerU Standard；舊 PaddleOCR 腳本逐份執行，尚未驗證安全多工。Tesseract 不作資料處理預設引擎。需 UAC 時由使用者核准，不繞過權限。
 7. **檢查 Python 轉換套件是否已安裝**：
    ```bash
    pip install pymupdf pandas openpyxl
@@ -314,7 +314,7 @@ npm install -g @bitbonsai/mcpvault
      - docx → pandoc
      - xlsx → pandas + openpyxl（不經 pandoc，以確保表格結構穩定）
      - pdf → pymupdf
-     - 圖片（png/jpg）→ Tesseract OCR
+     - 圖片（png/jpg）→ 依 OCR 分流流程使用 PaddleOCR 或 MinerU
   3. **歸檔**：轉換後的 MD 檔直接存放至 `資料處理/` 下的對應子資料夾，**不可暫存於 `資料蒐集/`**
   4. **分類**：讀取每個 MD 檔內容進行類型判斷與歸檔：
      - **調查報告**（關鍵字：調查報告、查核報告、審計報告）：完整報告→`1.基本資料分析/`；提取「查核意見」章節→`3.查核意見/`
@@ -1024,7 +1024,7 @@ tags:
    - docx → pandoc
    - xlsx → pandas + openpyxl（不經 pandoc，確保表格結構穩定）
    - pdf → pymupdf
-   - 掃描件 → 依 `../../ocr-scanned-files/references/ocr-routing.md` 分流 Tesseract／MinerU
+   - 掃描件 → 依 `../../ocr-scanned-files/references/ocr-routing.md` 分流 PaddleOCR／MinerU
 3. **歸檔**：轉換後的 MD 直接存放至 `資料處理/` 下的對應子資料夾，**不可暫存於 `資料蒐集/`**
 4. **類型判斷**：讀取每個 MD 檔內容，依關鍵字判斷檔案類型：
    - **調查報告**（關鍵字：調查報告、查核報告、審計報告）：完整報告→`1.基本資料分析/`；提取「查核意見」章節→`3.查核意見/`
@@ -1169,7 +1169,7 @@ TESSERACT_PATH = r"[tesseract完整路徑]"
 | docx | pandoc | 穩定支援格式與樣式 |
 | xlsx | pandas + openpyxl | 逐工作表轉為 MD 表格，保留欄位結構（pandoc 對 xlsx 支援不穩，故改用此方案） |
 | pdf | pymupdf（fitz） | 提取純文字與表格 |
-| 掃描 PDF／圖片 | 一般頁面 Tesseract 雙工；複雜版面／表格 MinerU 單工 | 缺項按需自動安裝與驗證 |
+| 掃描 PDF／圖片 | 一般掃描文件 PaddleOCR（舊腳本逐份）；複雜版面／表格 MinerU 單工 | 缺項按需自動安裝與驗證 |
 
 > **xlsx 轉換說明**：pandas + openpyxl 會將每個工作表轉為獨立的 markdown 表格區塊，並以工作表名稱作為區塊標題。此法可保留表格欄位名稱與資料列，遠比 pandoc 的 xlsx 轉換穩定。
 
@@ -1216,7 +1216,7 @@ Claude 會自動：
 | 日期 | 版本 | 更新內容 |
 |------|------|---------|
 | 2026-05-25 | v3.2 | 修正：xlsx → pandas/openpyxl（取代 pandoc）；限定掃描僅 `資料蒐集/`；MD 直接歸檔 `資料處理/`（不暫存）；新增檔案類型判斷規則表；查核意見章節提取方法；清理摘要報告輸出（含刪除清冊、保留清冊、筆數統計）；清理完成後詢問是否刪除 `資料蒐集/` 原始檔 |
-| 2026-12-03 | v3.3 | 掃描 OCR 改採按需分流：一般文件 Tesseract 雙工、複雜版面／表格 MinerU；依賴缺少時自動安裝、設定及驗證後續跑，不隨技能包附執行檔或模型。
+| 2026-12-03 | v3.4 | 掃描 OCR 改採按需分流：一般文件本機 PaddleOCR、複雜版面／表格 MinerU Standard；依賴缺少時自動安裝、設定及驗證後續跑，不隨技能包附執行檔或模型；舊腳本逐份處理。
 | 2026-05-20 | v3.1 | 新增查核意見總整理自動更新機制（每次 `/資料處理` 後自動提取分類、去重、產生日期版索引檔至 `3.查核意見/`）、查核意見總整理/明細移至 `3.查核意見/` 並以日期後綴命名 |
 | 2026-05-20 | v3.0 | 新增 Selenium 法規 PCode 查詢工具（get_pcode.py）、法規連結驗證規則、缺失問卷「評估項目依據說明」欄位、法規連結改為 LawAll.aspx 主頁格式、CLAUDE.md 規則完整化（可順利生成調查計畫及工作底稿） |
 | 2026-05-20 | v2.0 | 新增批次檔案轉換工具（Pandoc + pymupdf + Tesseract OCR）、統一轉換腳本、環境檢查擴充 |
