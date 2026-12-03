@@ -1,0 +1,40 @@
+{
+  "name": "審計第二大腦1.0",
+  "source": "C:\\Users\\ymguan\\.config\\opencode\\skills",
+  "skill_count": 17,
+  "file_count": 29,
+  "groups": [
+    {
+      "group": "核心產出（文書生成）",
+      "skills": [
+        "audit-secondbrain",
+        "audit-working-paper",
+        "audit-investigation-plan",
+        "audit-report-builder",
+        "audit-judgment-draft",
+        "final-accounts-audit-opinion",
+        "audit-info-publish"
+      ]
+    },
+    {
+      "group": "資料處理與蒐集",
+      "skills": [
+        "ocr-scanned-files",
+        "pccsearch",
+        "ezbid-bidders",
+        "pcic-export",
+        "fjudsearch",
+        "lvrlandmoigov",
+        "twgovsearch",
+        "gov-intelligence"
+      ]
+    },
+    {
+      "group": "日常同步",
+      "skills": [
+        "startup",
+        "shutdown"
+      ]
+    }
+  ]
+}
