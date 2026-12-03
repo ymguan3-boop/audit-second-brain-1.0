@@ -116,7 +116,7 @@ description: 審計第二大腦安裝與知識管理 — Obsidian + OpenCode MCP
 
 ## 詳細文件
 
-- `references/setup-guide.md`：15 階段完整操作、get_pcode.py 程式碼、批次轉換腳本、清理摘要報告格式、常見問題（v3.4；PaddleOCR + MinerU 依賴按需安裝）
+- `references/setup-guide.md`：15 階段完整操作、get_pcode.py 程式碼、批次轉換腳本、清理摘要報告格式、常見問題（v3.5；OCR 多工先建議並等使用者決定）
 - `審計第二大腦開工自動同步技能.md`：開工／收工自動同步與 Git 備份
 - `docs/working-paper-principle.md`（repo）：工作底稿生成原則
 

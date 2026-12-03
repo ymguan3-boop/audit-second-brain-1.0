@@ -34,7 +34,7 @@ Copy-Item -Recurse -Force ".\audit-second-brain-1.0\審計第二大腦1.0\*" "$e
 
 | 技能 | 用途 | 檔案 |
 |---|---|---|
-| [`ocr-scanned-files`](審計第二大腦1.0/ocr-scanned-files/SKILL.md) | 掃描件批次 OCR：一般文件 PaddleOCR、複雜版面／表格 MinerU Standard；缺少引擎時按需自動安裝，支援斷點續跑 | 2 / 13 KB |
+| [`ocr-scanned-files`](審計第二大腦1.0/ocr-scanned-files/SKILL.md) | 掃描件批次 OCR：一般文件 PaddleOCR、複雜版面／表格 MinerU Standard；開工前先建議多工並等使用者決定；缺少引擎時按需自動安裝，支援斷點續跑 | 2 / 13 KB |
 | [`pccsearch`](審計第二大腦1.0/pccsearch/SKILL.md) | 政府電子採購網（PCC）標案查詢 | 1 / 4 KB |
 | [`ezbid-bidders`](審計第二大腦1.0/ezbid-bidders/SKILL.md) | ezbid.tw 投標廠商資料抓取 | 5 / 18 KB |
 | [`pcic-export`](審計第二大腦1.0/pcic-export/SKILL.md) | 公共工程雲端服務網（PCIC）標案資料匯出 Excel | 2 / 17 KB |
