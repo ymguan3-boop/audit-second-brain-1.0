@@ -23,7 +23,7 @@ Copy-Item -Recurse -Force ".\audit-second-brain-1.0\審計第二大腦1.0\*" "$e
 | 技能 | 用途 | 檔案 |
 |---|---|---|
 | [`audit-secondbrain`](審計第二大腦1.0/audit-secondbrain/SKILL.md) | 第二大腦建置與知識管理：Obsidian + MCP Vault 設定、批次轉換分類、四層歸檔、六類產出歸檔鐵則 | 4 / 69 KB |
-| [`audit-working-paper`](審計第二大腦1.0/audit-working-paper/SKILL.md) | 工作底稿與查核意見：四階段結構、金額認定、罰則取捨、表1 缺失明細、交稿檢核 | 1 / 16 KB |
+| [`audit-working-paper`](審計第二大腦1.0/audit-working-paper/SKILL.md) | 工作底稿與查核意見：四階段結構、金額認定、罰則取捨、表1 缺失明細、交稿檢核 | 1 / 27 KB |
 | [`audit-investigation-plan`](審計第二大腦1.0/audit-investigation-plan/SKILL.md) | 調查計畫：11 章節計畫 + 法規連結、調閱清單、缺失評估問卷三份配套（MD + DOCX） | 1 / 8 KB |
 | [`audit-report-builder`](審計第二大腦1.0/audit-report-builder/SKILL.md) | 調查報告彙整：由調查計畫與工作底稿自動產出完整報告 | 3 / 127 KB |
 | [`audit-judgment-draft`](審計第二大腦1.0/audit-judgment-draft/SKILL.md) | 申訴審議判斷書簽文：判斷書 PDF OCR 後產出簽辦公文 | 1 / 12 KB |
@@ -34,7 +34,7 @@ Copy-Item -Recurse -Force ".\audit-second-brain-1.0\審計第二大腦1.0\*" "$e
 
 | 技能 | 用途 | 檔案 |
 |---|---|---|
-| [`ocr-scanned-files`](審計第二大腦1.0/ocr-scanned-files/SKILL.md) | 掃描件批次 OCR：一般文件 PaddleOCR PP-OCRv6/chinese_cht、複雜版面／表格 MinerU；每批依資料量與硬體動態估工並等使用者決定；缺少引擎時按需自動安裝，支援斷點續跑 | 2 / 13 KB |
+| [`ocr-scanned-files`](審計第二大腦1.0/ocr-scanned-files/SKILL.md) | 掃描件批次 OCR：PaddleOCR 3.7（PP-OCRv5 mobile 偵測＋辨識、純 CPU、關閉 mkldnn）；讀取處理紀錄中「掃描件」逐檔辨識 PDF／圖片，輸出含 frontmatter 之 MD 並自動分類歸檔，支援斷點續跑與單檔容錯 | 2 / 13 KB |
 | [`pccsearch`](審計第二大腦1.0/pccsearch/SKILL.md) | 政府電子採購網（PCC）標案查詢 | 1 / 4 KB |
 | [`ezbid-bidders`](審計第二大腦1.0/ezbid-bidders/SKILL.md) | ezbid.tw 投標廠商資料抓取 | 5 / 18 KB |
 | [`pcic-export`](審計第二大腦1.0/pcic-export/SKILL.md) | 公共工程雲端服務網（PCIC）標案資料匯出 Excel | 2 / 17 KB |
@@ -75,3 +75,4 @@ Copy-Item -Recurse -Force ".\audit-second-brain-1.0\審計第二大腦1.0\*" "$e
 | 日期 | 版本 | 內容 |
 |---|---|---|
 | 2026-12-03 | 1.0 | 首次建立：自 OpenCode 使用中技能整理 17 支，含六類產出歸檔鐵則與 `open_in_obsidian.ps1` |
+| 2026-12-04 | 1.1 | 同步 OpenCode 現行版：資料處理技能改回 PaddleOCR PP-OCRv5 mobile 單一流程（移除 Tesseract／MinerU 路由與 ocr-routing.md）；工作底稿技能補第拾貳節（v1.6） |
