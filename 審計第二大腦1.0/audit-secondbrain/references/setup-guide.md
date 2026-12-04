@@ -92,7 +92,7 @@ tags:
 5. **檢查 Pandoc 是否已安裝**（用於 docx 轉 md，xlsx 改用 pandas/openpyxl）：
    - 先嘗試 `pandoc --version`；若未安裝，依作業系統官方／可信套件來源安裝，Windows 使用 `winget install --id JohnMacFarlane.Pandoc --exact --source winget --accept-source-agreements --accept-package-agreements`。
    - 安裝後記錄 Pandoc 完整路徑；xlsx → md 使用 pandas + openpyxl。
-6. **OCR 引擎按需準備**：技能安裝／更新時，依 `../../ocr-scanned-files/references/ocr-routing.md` 檢查並驗證 PaddleOCR PP-OCRv6/chinese_cht 繁中模型及本機快取。每批 `/資料處理` 開始前盤點數量、頁數、版面及 CPU/RAM/GPU，動態估算 PaddleOCR/MinerU 工數，說明速度與資源取捨並等使用者決定；以安全 worker runner 及主程序集中寫進度。一般掃描文件用本機 PaddleOCR，複雜版面或表格用 MinerU；不把執行檔或模型放技能資料夾/GitHub。Tesseract 不作預設引擎。需 UAC 時由使用者核准，不繞過權限。
+6. **OCR 引擎按需準備**：技能安裝／更新時，依 `../../ocr-scanned-files/references/ocr-routing.md` 檢查並驗證 PaddleOCR PP-OCRv6/chinese_cht 繁中模型及本機快取。每批 `/資料處理` 開始前盤點數量、頁數、版面及 CPU/RAM/GPU，動態估算 PaddleOCR/MinerU 工數，在聊天直接列編號選項、建議與速度／資源取捨並等使用者回覆，不可只稱已送出選擇題；以安全 worker runner 及主程序集中寫進度。一般掃描文件用本機 PaddleOCR，複雜版面或表格用 MinerU；不把執行檔或模型放技能資料夾/GitHub。Tesseract 不作預設引擎。需 UAC 時由使用者核准，不繞過權限。
 7. **檢查 Python 轉換套件是否已安裝**：
    ```bash
    pip install pymupdf pandas openpyxl
