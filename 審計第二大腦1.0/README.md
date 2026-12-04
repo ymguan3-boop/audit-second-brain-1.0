@@ -13,7 +13,7 @@
 | `final-accounts-audit-opinion` | 總決算審核意見：報告 + 核復檔案彙整為「重要審核意見」WORD |
 | `audit-info-publish` | 重要政府審計資訊：比對審計部近 2 年案例後撰寫發布稿 |
 | **資料處理與蒐集** | |
-| `ocr-scanned-files` | 掃描件批次 OCR：無文字層 PDF/圖片轉 Markdown，支援斷點續跑 |
+| `ocr-scanned-files` | 掃描件 OCR 轉 Markdown：Tesseract／PP-OCRv6／MinerU 選擇、估時、品質證據與動態工數 |
 | `pccsearch` | 政府電子採購網（PCC）標案查詢 |
 | `ezbid-bidders` | ezbid.tw 投標廠商資料抓取 |
 | `pcic-export` | 公共工程雲端服務網（PCIC）標案資料匯出 Excel |

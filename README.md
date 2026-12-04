@@ -34,7 +34,7 @@ Copy-Item -Recurse -Force ".\audit-second-brain-1.0\審計第二大腦1.0\*" "$e
 
 | 技能 | 用途 | 檔案 |
 |---|---|---|
-| [`ocr-scanned-files`](審計第二大腦1.0/ocr-scanned-files/SKILL.md) | 掃描件批次 OCR：PaddleOCR 3.7（PP-OCRv5 mobile 偵測＋辨識、純 CPU、關閉 mkldnn）；讀取處理紀錄中「掃描件」逐檔辨識 PDF／圖片，輸出含 frontmatter 之 MD 並自動分類歸檔，支援斷點續跑與單檔容錯 | 2 / 13 KB |
+| [`ocr-scanned-files`](審計第二大腦1.0/ocr-scanned-files/SKILL.md) | 掃描件轉 Markdown：Tesseract、PP-OCRv6 與 MinerU 依文件分流；批次前列時間估算與品質證據供使用者選擇，按硬體估算工數並保護記憶體 | 2 / 20 KB |
 | [`pccsearch`](審計第二大腦1.0/pccsearch/SKILL.md) | 政府電子採購網（PCC）標案查詢 | 1 / 4 KB |
 | [`ezbid-bidders`](審計第二大腦1.0/ezbid-bidders/SKILL.md) | ezbid.tw 投標廠商資料抓取 | 5 / 18 KB |
 | [`pcic-export`](審計第二大腦1.0/pcic-export/SKILL.md) | 公共工程雲端服務網（PCIC）標案資料匯出 Excel | 2 / 17 KB |
@@ -76,3 +76,5 @@ Copy-Item -Recurse -Force ".\audit-second-brain-1.0\審計第二大腦1.0\*" "$e
 |---|---|---|
 | 2026-12-03 | 1.0 | 首次建立：自 OpenCode 使用中技能整理 17 支，含六類產出歸檔鐵則與 `open_in_obsidian.ps1` |
 | 2026-12-04 | 1.1 | 同步 OpenCode 現行版：資料處理技能改回 PaddleOCR PP-OCRv5 mobile 單一流程（移除 Tesseract／MinerU 路由與 ocr-routing.md）；工作底稿技能補第拾貳節（v1.6） |
+
+| 2026-12-04 | 1.2 | 修正 OCR 技能：恢復 Tesseract／PP-OCRv6／MinerU 方案選擇、估時與精確度證據規則、繁中模型驗證及動態工數與記憶體保護；舊腳本保留為相容單工工具 |
