@@ -25,7 +25,7 @@ Copy-Item -Recurse -Force ".\audit-second-brain-1.0\審計第二大腦1.0\*" "$e
 | [`audit-secondbrain`](審計第二大腦1.0/audit-secondbrain/SKILL.md) | 第二大腦建置與知識管理：Obsidian + MCP Vault 設定、批次轉換分類、四層歸檔、六類產出歸檔鐵則 | 4 / 69 KB |
 | [`audit-working-paper`](審計第二大腦1.0/audit-working-paper/SKILL.md) | 工作底稿與查核意見：四階段結構、金額認定、罰則取捨、表1 缺失明細、交稿檢核 | 1 / 27 KB |
 | [`audit-investigation-plan`](審計第二大腦1.0/audit-investigation-plan/SKILL.md) | 調查計畫：11 章節計畫 + 法規連結、調閱清單、缺失評估問卷三份配套（MD + DOCX） | 1 / 8 KB |
-| [`audit-report-builder`](審計第二大腦1.0/audit-report-builder/SKILL.md) | 調查報告彙整：由調查計畫與工作底稿自動產出完整報告 | 3 / 127 KB |
+| [`audit-report-builder`](審計第二大腦1.0/audit-report-builder/SKILL.md) | 調查報告彙整 v2（設定檔模式，先骨架後出稿、表號管理、清稿與 QA 檢核；保留舊版萃取後備模式） | 5 / 196 KB |
 | [`audit-judgment-draft`](審計第二大腦1.0/audit-judgment-draft/SKILL.md) | 申訴審議判斷書簽文：判斷書 PDF OCR 後產出簽辦公文 | 1 / 12 KB |
 | [`final-accounts-audit-opinion`](審計第二大腦1.0/final-accounts-audit-opinion/SKILL.md) | 總決算審核意見：報告 + 核復檔案彙整為「重要審核意見」WORD | 2 / 18 KB |
 | [`audit-info-publish`](審計第二大腦1.0/audit-info-publish/SKILL.md) | 重要政府審計資訊：比對審計部近 2 年案例後撰寫發布稿 | 1 / 7 KB |

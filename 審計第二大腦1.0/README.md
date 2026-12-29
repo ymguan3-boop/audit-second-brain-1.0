@@ -8,7 +8,7 @@
 | `audit-secondbrain` | 第二大腦建置與知識管理：Obsidian + MCP Vault 設定、批次轉換分類、四層歸檔、六類產出歸檔鐵則 |
 | `audit-working-paper` | 工作底稿與查核意見：四階段結構、法規版本認定、金額認定、罰則取捨、表1 缺失明細、無異常取捨、交稿檢核 |
 | `audit-investigation-plan` | 調查計畫：11 章節計畫 + 法規連結、調閱清單、缺失評估問卷三份配套（MD + DOCX） |
-| `audit-report-builder` | 調查報告彙整：由調查計畫與工作底稿自動產出完整報告 |
+| `audit-report-builder` | 調查報告彙整 v2：設定檔模式（JSON／YAML）先出骨架再產 DOCX，自動表號、版式、清稿與 QA；保留舊版萃取後備模式 |
 | `audit-judgment-draft` | 申訴審議判斷書簽文：判斷書 PDF OCR 後產出簽辦公文 |
 | `final-accounts-audit-opinion` | 總決算審核意見：報告 + 核復檔案彙整為「重要審核意見」WORD |
 | `audit-info-publish` | 重要政府審計資訊：比對審計部近 2 年案例後撰寫發布稿 |
